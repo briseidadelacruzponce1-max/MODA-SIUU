@@ -1,0 +1,43 @@
+body{
+    background:#f8f8f8;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.hero{
+    height:500px;
+    background:url('../img/fondo.png');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,.6);
+    color:white;
+    padding:40px;
+    border-radius:15px;
+}
+
+.slider-img{
+    height:500px;
+    object-fit:cover;
+}
+
+.producto{
+    transition:.4s;
+}
+
+.producto:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
